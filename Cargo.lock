@@ -1234,9 +1234,9 @@ dependencies = [
 
 [[package]]
 name = "minikalman"
-version = "0.7.0"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "22aef9cbbc3f6666b6c106ff945ff4bb1e26d4f2a90dd5079e74a0297f27fd21"
+checksum = "8d476e80acda50a0513cb921c2df5ba62540284cd408cb2cd4fc3425c431e4ab"
 dependencies = [
  "libm",
  "num-traits",
